@@ -22,7 +22,7 @@
 
 ### Full Stack Software Engineer | System Design | Cloud | AI-Driven Development
 
-I have been building software since 2021, from company websites to microservices, cloud platforms and AI-powered products. I do products from the first client conversation through system design and development to live deployment.
+I have been building software since 2021, from company websites to microservices, cloud platforms and AI-powered products. I take products from the first client conversation through system design and development to live deployment.
 
 ## Highlights
 
@@ -143,6 +143,7 @@ I have been building software since 2021, from company websites to microservices
 ### Design Tools
 
 ![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge)
 
 ## Career journey
 
