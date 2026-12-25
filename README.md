@@ -30,10 +30,6 @@ I have been building software since 2021, from company websites to microservices
 - 🧭 Own a job portal **end to end**: planning, system design, development, AWS deployment and client discussions
 - 🤝 Conducted **60+ technical interviews**
 
-## My stats
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnaprasad45&layout=compact&theme=blue-green&hide=css,html,ejs,dockerfile" alt="Most used languages" />
-
 ## What I do
 
 - 🏗️ **Architecture:** design systems and microservices, plan data models and integrations, and estimate costs
@@ -42,6 +38,23 @@ I have been building software since 2021, from company websites to microservices
 - ☁️ **Cloud:** run staging and production on AWS with Docker and Cloudflare
 - 🤖 **AI:** deploy self-hosted AI services for resume parsing, translation and chatbots, and integrate LLMs into products
 - 🔒 **Quality:** carry out security checks and code reviews before every release
+
+## 🎓 Learn with me
+
+<img src="learn-with-me.svg" alt="Learn with me: small, hands-on projects that explain one idea at a time" width="100%" />
+
+New to a topic? Start here. Each project is kept small so that you can read the code, run it and understand it.
+
+| Project | What you will learn | Built with |
+| --- | --- | --- |
+| 📚 **[Data Structures Guide](https://github.com/krishnaprasad45/DataStructures-Guide)** | Linked lists, graphs and five common sorting algorithms | JavaScript |
+| 🔗 **[HTTP Microservices Demo](https://github.com/krishnaprasad45/Http-microservices-Demo)** | How two services communicate over HTTP | NestJS |
+| 📘 **[Swagger Demo](https://github.com/krishnaprasad45/Swagger-Demo-Nest)** | How to document and test APIs in the browser | NestJS, Swagger |
+| 🧱 **[NestJS CRUD Demo](https://github.com/krishnaprasad45/NestJS-CRUD-Demo)** | How modules, controllers and services fit together | NestJS |
+| 🧠 **[Redux Demo](https://github.com/krishnaprasad45/ReduxDemo)** | How to set up a store and slices with Redux Toolkit | React, Redux Toolkit |
+| 🔄 **[CRUD with React, Redux and Node](https://github.com/krishnaprasad45/CRUD-React-Redux-Node)** | How a front end and back end work together in one app | React, Redux, Node.js |
+
+⭐ If a project helps you, please give it a star.
 
 ## 🛠️ Skills
 
@@ -155,6 +168,7 @@ I have been building software since 2021, from company websites to microservices
 
 | Project | Description | Built with |
 | --- | --- | --- |
+| [Data Structures Guide](https://github.com/krishnaprasad45/DataStructures-Guide) | Linked lists, graphs and sorting algorithms in simple code | JavaScript |
 | [HTTP Microservices Demo](https://github.com/krishnaprasad45/Http-microservices-Demo) | Two services communicating over HTTP | NestJS, TypeScript |
 | [Task Management Platform](https://github.com/krishnaprasad45/Task-Management-Platform-Server) | Team task tracking with secure sign-in ([frontend](https://github.com/krishnaprasad45/Task-Management-Platform-Client)) | Node.js, Express, MongoDB, React |
 | [StudyOnline](https://github.com/krishnaprasad45/StudyOnline-Client-Redux-React-TypeScript-Tailwind-) | Coding education platform with mentors, chat and video calls | React, Redux, Socket.IO, WebRTC, Stripe |
