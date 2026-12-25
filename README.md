@@ -41,7 +41,11 @@ I have been building software since 2021, from company websites to microservices
 
 ## 🎓 Learn with me
 
-<img src="learn-with-me.svg" alt="Learn with me: small, hands-on projects that explain one idea at a time" width="100%" />
+<a href="https://github.com/krishnaprasad45?tab=repositories"><img src="learn-with-me.svg" alt="Learn with me: small, hands-on projects that explain one idea at a time" width="100%" /></a>
+
+<p align="center"><a href="https://github.com/krishnaprasad45/DataStructures-Guide"><img src="learn-data-structures.svg" alt="Data Structures: Linked lists, graphs, sorting" width="33%" /></a><a href="https://github.com/krishnaprasad45/Http-microservices-Demo"><img src="learn-microservices.svg" alt="Microservices: Services talking over HTTP" width="33%" /></a><a href="https://github.com/krishnaprasad45/Swagger-Demo-Nest"><img src="learn-swagger.svg" alt="Swagger: Document and test APIs" width="33%" /></a><a href="https://github.com/krishnaprasad45/NestJS-CRUD-Demo"><img src="learn-nestjs-crud.svg" alt="NestJS CRUD: Modules and controllers" width="33%" /></a><a href="https://github.com/krishnaprasad45/ReduxDemo"><img src="learn-redux.svg" alt="Redux Toolkit: Store and slices" width="33%" /></a><a href="https://github.com/krishnaprasad45/CRUD-React-Redux-Node"><img src="learn-react-node.svg" alt="React + Node: Full stack CRUD app" width="33%" /></a></p>
+
+👆 Click a card to open the project.
 
 New to a topic? Start here. Each project is kept small so that you can read the code, run it and understand it.
 
