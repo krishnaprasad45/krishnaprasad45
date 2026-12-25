@@ -1,6 +1,6 @@
 # Hi, I'm Krishna Prasad 👋
 
-**Full Stack Software Engineer at WebSenor**, taking products from the first client conversation to live deployment.
+**Full Stack Software Engineer at WebSenor**, taking products from the client conversation to live deployment.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-secretcode.in-111827?style=flat-square)](https://secretcode.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/krishna-prasad-c-4830a9192)
