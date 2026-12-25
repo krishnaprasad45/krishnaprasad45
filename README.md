@@ -8,22 +8,22 @@
 
 ## What I do
 
-- 🏗️ **Design and build** backends with NestJS, Node.js and PostgreSQL
-- 💻 **Create** web apps and admin panels with React, Next.js and TypeScript
+- 🏗️ **Design and build** backends with NestJS, Microservices, Docker, Redis, Node.js and PostgreSQL
+- 💻 **Create** web apps and admin panels with React, Next.js, Redux and TypeScript
 - ☁️ **Deploy** with AWS, Cloudflare and Docker, including self-hosted AI services
 - 🤖 **Move faster with AI tools**, with security and code review before every release
 
 ## Highlights
 
 - Own a job portal end to end: planning, system design, development, AWS deployment and client discussions
-- Contributed to **8 projects**, including job portals, an emergency app, a chat app with translation and a solar energy app
-- Conducted **50+ technical interviews**
+- Contributed to **20+ projects**, including ,shopify, payroll, job portals, LMS, an emergency app, a chat app with translation and a solar energy app,etc
+- Conducted **60+ technical interviews**
 
 ## Tech stack
 
 | Area | Tools |
 | --- | --- |
-| **Backend** | NestJS, Node.js, Express |
+| **Backend** | NestJS, Node.js, Express | Microservices
 | **Frontend** | React, Next.js, TypeScript, Redux |
 | **Data** | PostgreSQL, MongoDB, Redis |
 | **Cloud and DevOps** | AWS, Cloudflare, Docker |
@@ -43,9 +43,7 @@
 | --- | --- |
 | [HTTP Microservices Demo](https://github.com/krishnaprasad45/Http-microservices-Demo) | Two NestJS services communicating over HTTP |
 | [Task Management Platform](https://github.com/krishnaprasad45/Task-Management-Platform-Server) | Team task tracking API with Node.js, Express and MongoDB ([frontend](https://github.com/krishnaprasad45/Task-Management-Platform-Client)) |
-| [StudyOnline](https://github.com/krishnaprasad45/StudyOnline-Client-Redux-React-TypeScript-Tailwind-) | Coding education platform with mentors, chat and video calls ([live demo](https://react-study-online.vercel.app)) |
+| [StudyOnline](https://github.com/krishnaprasad45/StudyOnline-Client-Redux-React-TypeScript-Tailwind-) | Coding education platform with mentors, chat and video calls |
 | [Cricket11](https://github.com/krishnaprasad45/Cricket11) | Fantasy cricket backend that scores teams from match results |
 
 ---
-
-My recent professional work is on my work account: [@krishnawebsenor-design](https://github.com/krishnawebsenor-design)
